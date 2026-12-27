@@ -35,15 +35,7 @@ Enfocado en diseñar arquitecturas limpias, conectar sistemas complejos y automa
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Keviny-Abalo&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keviny-Abalo&layout=compact&theme=tokyonight" alt="Lenguajes más usados" height="165" />
-</p>
-
----
 
 ### 📫 Contacto
-- 💼 [LinkedIn](https://linkedin.com/in/tu-usuario) *(cambia este enlace por el tuyo)*
-- 📧 Correo: `tu-correo@ejemplo.com`
+- 💼 [LinkedIn](www.linkedin.com/in/kevin-abaloy-1496482aa) 
+- 📧 Correo: `Kevinyens342@gmail.com`
