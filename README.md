@@ -37,5 +37,5 @@ Enfocado en diseñar arquitecturas limpias, conectar sistemas complejos y automa
 
 
 ### 📫 Contacto
-- 💼 [LinkedIn](www.linkedin.com/in/kevin-abaloy-1496482aa) 
+- 💼 [LinkedIn](https://www.linkedin.com/in/kevin-abaloy-1496482aa) 
 - 📧 Correo: `Kevinyens342@gmail.com`
